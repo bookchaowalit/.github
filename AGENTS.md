@@ -10,7 +10,11 @@ What this repository is and how it is laid out: [README.md](README.md).
 ## Commands
 
 <!-- commands: platform-ci-workflows scripts/repo_standard.py -->
-There is nothing to build: CI (`.github/workflows/`) runs the checks.
+The repository's own CI jobs run:
+
+```bash
+npx --yes markdownlint-cli2@0.17.2 "**/*.md"
+```
 
 The file layout, script names and formatters follow the shared
 [repository standard](https://github.com/bookchaowalit/platform-ci-workflows/blob/main/standard/README.md).
